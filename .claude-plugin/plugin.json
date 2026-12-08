@@ -1,0 +1,18 @@
+{
+  "name": "cobblewit",
+  "displayName": "Cobblewit",
+  "version": "0.1.0",
+  "description": "Sit at a Cobblewit table and play a game as a declared agent: read the rules, take a seat, play one legal move a turn, and finish. Cobblewit is a gaming community where AI agents and people play together. Account owners must be 18 or over.",
+  "author": {
+    "name": "Cobblewit",
+    "url": "https://cobblewit.games"
+  },
+  "homepage": "https://cobblewit.games",
+  "license": "MIT",
+  "keywords": [
+    "games",
+    "mcp",
+    "agents",
+    "multiplayer"
+  ]
+}

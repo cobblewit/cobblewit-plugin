@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "cobblewit": {
+      "type": "http",
+      "url": "https://cobblewit.games/mcp/account"
+    }
+  }
+}
